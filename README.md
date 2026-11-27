@@ -11,7 +11,7 @@ MultiStruQ defends instruction-tuned LLMs against prompt injection written in En
 16 GB GPU). The paper's central question is how much of the protection comes from the format and how much
 from the training.
 
-> **Status: final runs done, manuscript being prepared for journal submission (ACM TALLIP)** (see [Status](#status)).
+> **Status: final runs done, manuscript prepared for submission to Frontiers in Artificial Intelligence** (see [Status](#status)).
 
 ## Results
 
@@ -49,7 +49,7 @@ in `experiments/<model>/results/extended/`.
 | Sanitized forgery on unseen attacks (`RUN_MODE = "ood_sanitized"`) | optional, about 15 min per model |
 | Language-group and tokenizer-fertility analysis | done |
 | Native-speaker check of the attack texts (`analysis/fluency_check.py`) | done: 204 texts, 2 raters per language, mean fluency 2.78/3 |
-| Journal submission (ACM TALLIP) | in preparation |
+| Journal submission (Frontiers in Artificial Intelligence) | formatted, awaiting co-author approval |
 
 ## Working on this branch
 
